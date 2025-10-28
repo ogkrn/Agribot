@@ -1,0 +1,155 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+chat/
+*/bin/
+*/Scripts/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets / env
+.env
+*.env
+
+# Large models / index files - keep out of git, use Git LFS or external hosting
+models/
+*.gguf
+faiss_index_file/
+index.faiss
+
+# Other
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+*.pytest_cache/
+.nox/
+coverage.xml
+,cover
+hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# virtualenvs
+#  - the 'chat' venv used in this project
+chat/
+venv/
+ENV/
+.env/
+.venv/
+env/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# dotenv
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Model & data artifacts (do NOT commit large model weights or index files)
+# Keep model files out of git; use Git LFS or external hosting (Hugging Face, S3, etc.)
+*.gguf
+*.bin
+models/
+models/**
+faiss_index_file/
+index.faiss
+*.index
+*.pth
+*.pt
+*.safetensors
+
+# Optional: wheelhouse
+wheelhouse/
+
+# Local settings
+local_settings.py
+
+# SQLite DB
+*.sqlite3
+
+# Mac files
+.Spotlight-V100
+.Trashes
+
+# Editor backups
+*~
+*.swp
+
+# Secrets, keys
+secrets.yml
+*.pem
+*.key
+
+# Keep this file tracked, but DO NOT commit large binaries or model files.
+*.sqlite3
